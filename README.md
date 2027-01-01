@@ -4,7 +4,7 @@ Echo is a bat pony who lives in Ponyville. You can pet her wings and watch them 
 
 **[Download Echo 1.1.1 (echo.pck)](https://github.com/Mastrue/Echo/releases/download/Echo_1.1.1/echo.pck)** · [Changelog](CHANGELOG.md)
 
-![Echo with one bat wing extended on a Ponyville street](docs/screenshots/echo-open-wing.png)
+![Echo with one bat wing extended on a Canterlot street](docs/screenshots/echo-open-wing.png)
 
 *Echo's extended bat wing in Ponyville.*
 
