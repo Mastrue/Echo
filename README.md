@@ -4,6 +4,10 @@ Echo is a bat pony who lives in Ponyville. You can pet her wings and watch them 
 
 **[Download Echo 1.1.1 (echo.pck)](https://github.com/Mastrue/Echo/releases/download/Echo_1.1.1/echo.pck)** · [Changelog](CHANGELOG.md)
 
+![Echo with one bat wing extended on a Ponyville street](docs/screenshots/echo-open-wing.png)
+
+*Echo's extended bat wing in Ponyville.*
+
 ## Installation and updates
 
 1. Close HomeEquestria.
@@ -17,7 +21,7 @@ To disable Echo, close the game and move `echo.pck` out of the mods folder.
 
 | Component | Version |
 | --- | --- |
-| HomeEquestria | 0.3.2-maredev |
+| HomeEquestria | 0.5.1.4-maredev |
 | Godot | 4.5 (he1) |
 | Grooming | 1.0.5 |
 
@@ -28,6 +32,16 @@ Mod ID `echo` · Author **mastrue** · [Mod source](mods/echo/)
 The companion mod adds mango, dragon fruit and passion fruit to the Ponyville market. It is available as a separate [Exotic fruits download](https://github.com/Mastrue/Echo/releases/download/Echo_1.0.2/exotic_fruit.pck).
 
 ## Gallery
+
+![Echo smiling with her forelock swept to one side and her wing folded](docs/screenshots/echo-folded-wing.png)
+
+*A closer look at Echo's forelock, fangs and folded wing.*
+
+![Rear view of Echo in flight above Ponyville](docs/screenshots/echo-in-flight.png)
+
+*Echo's wings in flight, seen from behind.*
+
+### Earlier screenshots
 
 <img width="1104" height="857" alt="image" src="https://github.com/user-attachments/assets/7da6395c-20d0-4ffb-b45e-8de9a1cc436f" />
 
