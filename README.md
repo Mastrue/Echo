@@ -1,6 +1,6 @@
 # Echo (Bat Pony NPC)
 
-Echo is a bat pony who lives in Ponyville. You can pet her wings and watch them unfold. Version 1.1.1 reshapes her mane, forelock and wings to match her reference artwork. With Grooming 1.0.5, her bat wings stay free of loose feathers.
+Echo is a bat pony who lives in Ponyville. Version 1.1.1 reshapes her mane, forelock and wings to match her reference artwork. With Grooming 1.0.5, her bat wings stay free of loose feathers.
 
 **[Download Echo 1.1.1 (echo.pck)](https://github.com/Mastrue/Echo/releases/download/Echo_1.1.1/echo.pck)** · [Changelog](CHANGELOG.md)
 
@@ -10,12 +10,7 @@ Echo is a bat pony who lives in Ponyville. You can pet her wings and watch them 
 
 ## Installation and updates
 
-1. Close HomeEquestria.
-2. Place the downloaded `echo.pck` in the game's `mods` folder, replacing the previous copy.
-3. If you installed the separate `echo_no_feathers.pck` fix, remove it from your mods. Echo 1.1.1 includes the fix.
-4. Launch HomeEquestria.
-
-To disable Echo, close the game and move `echo.pck` out of the mods folder.
+Place the downloaded `echo.pck` in the game's `mods` folder, replacing the previous copy.
 
 ## Compatibility
 
