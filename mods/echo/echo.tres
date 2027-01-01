@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="PonyIdentity" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://world/characters/hybrid_mare/pony_identity.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://mods/echo/echo_mark.res" id="2_mark"]
+
+[resource]
+script = ExtResource("1_script")
+id = "echo"
+display_name = "Echo"
+race = 1
+can_fly = true
+coat_fill = Color(0.537, 0.537, 0.537, 1)
+coat_line = Color(0.314, 0.314, 0.314, 1)
+coat_shade = Color(0.447, 0.447, 0.447, 1)
+mane_line = Color(0.075, 0.075, 0.16, 1)
+iris_color = Color(0.93, 0.6, 0.22, 1)
+lash_style = 0
+cutie_mark = ExtResource("2_mark")
+hair_scene = "res://mods/echo/echo_hair.scn"
+hair_prefix = "Echo"
+tail_terminal_length = 0.16
+blush_color = Color(0.72, 0.42, 0.72, 1)
+heart_colors = Array[Color]([Color(0.62, 0.36, 0.85, 1), Color(0.45, 0.22, 0.7, 1), Color(0.78, 0.55, 0.95, 1)])
+ai_profile = "res://mods/echo/echo.json"

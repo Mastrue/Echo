@@ -1,0 +1,12 @@
+{
+	"id": "echo",
+	"name": "Echo (Bat Pony NPC)",
+	"version": "1.1.1",
+	"author": "mastrue",
+	"description": "Echo, a bat pony mare living in Ponyville. Pet her bat wings to open them without preening feathers.",
+	"game_version": "0.3.2-maredev",
+	"entry": "res://mods/echo/main.gd",
+	"extends": [
+		"res://mods/echo/ext/grooming.gd"
+	]
+}
